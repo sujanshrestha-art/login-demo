@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Login Demo</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            padding: 50px;
+        }
+        .login-box {
+            background: white;
+            padding: 20px;
+            width: 300px;
+            margin: auto;
+            border-radius: 5px;
+            box-shadow: 0 0 10px #aaa;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+        button {
+            width: 100%;
+            padding: 8px;
+            background: #007BFF;
+            color: white;
+            border: none;
+        }
+        #result {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-box">
+    <h3>Student Login</h3>
+
+    <input type="text" id="username" placeholder="Username" required>
+    <input type="password" id="password" placeholder="Password" required>
+
+    <button onclick="login()">Login</button>
+
+    <p id="result"></p>
+</div>
+
+<script>
+function login() {
+    // You decide credentials later
+    const validUser = "student";
+    const validPass = "cyber123";
+
+    let u = document.getElementById("username").value;
+    let p = document.getElementById("password").value;
+
+    if (u === validUser && p === validPass) {
+        document.getElementById("result").innerHTML = "✅ Login Successful";
+        document.getElementById("result").style.color = "green";
+    } else {
+        document.getElementById("result").innerHTML = "❌ Invalid Credentials";
+        document.getElementById("result").style.color = "red";
+    }
+}
+</script>
+
+</body>
+</html>
